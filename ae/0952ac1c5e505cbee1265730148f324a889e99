@@ -1,0 +1,29 @@
+README.md
+  s_4e1aa33aeec163::t_3c3a858641f28b 1-6,8-12,15,17-28
+docs/index.html
+  s_4e1aa33aeec163::t_c0ba1fe5ff591f 1,5-9,12-13,16-34,37,39-43,48
+docs/mark.svg
+  s_4e1aa33aeec163::t_0f3a6147563794 1-11,13-14
+docs/ribbon.svg
+  s_4e1aa33aeec163::t_769e68db1d2bb1 1-3
+docs/site.js
+  s_4e1aa33aeec163::t_e6c7371be06155 1-6,8-9,11-12
+docs/style.css
+  s_4e1aa33aeec163::t_adc807d3407037 2-3,8,11-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.10",
+  "base_commit_sha": "ae0952ac1c5e505cbee1265730148f324a889e99",
+  "prompts": {},
+  "sessions": {
+    "s_4e1aa33aeec163": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a282a6-6069-79d0-a91a-e769fb4f8bb7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "LiGuanlin <liguanlin1_v@didiglobal.com>"
+    }
+  }
+}
