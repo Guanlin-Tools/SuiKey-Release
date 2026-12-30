@@ -1,0 +1,17 @@
+/*
+!/.gitignore
+!/README.md
+!/docs/
+/docs/*
+!/docs/.nojekyll
+!/docs/SHA256SUMS.txt
+!/docs/index.html
+!/docs/latest.json
+!/docs/mac-dark.jpg
+!/docs/mac-light.jpg
+!/docs/mark.svg
+!/docs/ribbon.svg
+!/docs/site.js
+!/docs/style.css
+!/docs/win-dark.jpg
+!/docs/win-light.jpg

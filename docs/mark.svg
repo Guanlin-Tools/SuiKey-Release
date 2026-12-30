@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1024" height="1024">
+<defs>
+<linearGradient id="b" x2=".78" y2="1"><stop stop-color="#76dcff"/><stop offset=".37" stop-color="#3284ff"/><stop offset=".76" stop-color="#4740ee"/><stop offset="1" stop-color="#7d37fa"/></linearGradient>
+<linearGradient id="c" x1=".1" y1="0" x2=".85" y2="1"><stop stop-color="#fff"/><stop offset=".42" stop-color="#eaffff"/><stop offset="1" stop-color="#a8ceff"/></linearGradient>
+<linearGradient id="d" x1="0" x2="1" y2=".5"><stop stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="mask"><rect x="12" y="12" width="488" height="488" rx="120"/></clipPath>
+<path id="r" d="M356 123H224c-101 0-141 128-37 151l106 24c18 4 11 31-17 31H159l-49 60h156c112 0 150-131 45-155l-106-24c-18-5-11-29 17-29h91z"/>
+</defs>
+<g clip-path="url(#mask)"><rect width="512" height="512" fill="url(#b)"/>
+<path d="M-10 410 C58 260 208 302 374 115Q480 4 580 62V-10H-10Z" fill="url(#d)" opacity=".6"/>
+<path d="M-30 479C100 330 381 419 531 169V560H-30Z" fill="url(#d)" opacity=".43"/>
+<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#r" transform="translate(0 11)" fill="#2022a5" opacity=".32"/><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#r" fill="url(#c)" stroke="#fff" stroke-width="3"/>
+<path d="M382 143q5 43 47 49-42 6-47 49-7-43-48-49 41-6 48-49" fill="white"/>
+<rect x="16" y="16" width="480" height="480" rx="116" fill="none" stroke="#fff" stroke-opacity=".32" stroke-width="6"/></g></svg>

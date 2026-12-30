@@ -1,0 +1,11 @@
+{
+  "product": "SuiKey",
+  "version": "3.0.0-rc.1",
+  "channel": "preview",
+  "mac": "https://github.com/Guanlin-Tools/SuiKey-Release/releases/download/v3.0.0-rc.1/SuiKey-3.0.0-rc.1-mac.zip",
+  "windows": "https://github.com/Guanlin-Tools/SuiKey-Release/releases/download/v3.0.0-rc.1/SuiKey-3.0.0-rc.1-win-x64.zip",
+  "sha256": {
+    "mac": "e989d484f67fca475f3f226c653cc088d8422e2de56f80f090c6887cfcdc3369",
+    "windows": "b229a5acddc7545a472389e4c33a01fb475cb39b231eb89089995169ae6e5a69"
+  }
+}
